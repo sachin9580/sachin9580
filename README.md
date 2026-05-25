@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi there 👋
 
-<!--
-**sachin9580/sachin9580** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🚀 About Me
+🎓 B.Tech CSE (Data Science) Student  
+💡 Passionate about Data Analysis, Machine Learning & Problem Solving  
+📊 Skilled in Python, SQL, Power BI, Excel & Data Visualization  
+💻 Learning DSA, Backend Development & System Design  
+📚 Building real-world projects and improving every day  
 
-Here are some ideas to get you started:
+## 🛠️ Technical Skills
+- Python & R
+- SQL
+- Power BI & MS Excel
+- Data Analysis & Visualization
+- Machine Learning (Fundamentals)
+- C++, DSA & OOPs
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 Current Goals
+- Strengthening problem-solving skills  
+- Building impactful data projects  
+- Preparing for internships & placements  
+- Growing as a Data Analyst / Data Scientist  
+
+## 📫 Connect With Me
+- LinkedIn: your-link
+- Email: your-email
+
+⭐ “Consistency and discipline create success.”
