@@ -20,7 +20,7 @@
 - Strengthening problem-solving skills  
 - Building impactful data projects  
 - Preparing for internships & placements  
-- Growing as a Data Analyst / Data Scientist  
+- Growing as a Data Scientist / Data  Engineer
 
 ## 📫 Connect With Me
 - LinkedIn: https://www.linkedin.com/in/contactsachinmaurya
