@@ -23,7 +23,7 @@
 - Growing as a Data Analyst / Data Scientist  
 
 ## 📫 Connect With Me
-- LinkedIn: your-link
-- Email: your-email
+- LinkedIn: https://www.linkedin.com/in/contactsachinmaurya
+- Email: maurya9580sachin@gmail.com
 
 ⭐ “Consistency and discipline create success.”
