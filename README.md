@@ -1,29 +1,18 @@
-# Hi there 👋
+# 💫 About Me:
+ Hi I'm B. Tech CSE (Data Science) Student<br>💡 Passionate about Data Analysis, Machine Learning & Problem Solving<br>📊 Skilled in Python, SQL, Power BI, Excel & Data Visualization<br>💻 Learning DSA, Backend Development & System Design<br>📚 Building real-world projects and improving every day<br><br>🛠️ Technical Skills<br>Python & R<br>SQL<br>Power BI & MS Excel<br>Data Analysis & Visualization<br>Machine Learning (Fundamentals)<br>C++, DSA & OOPs<br>Git & GitHub<br>📈 Current Goals<br>Strengthening problem-solving skills<br>Building impactful data projects<br>Preparing for internships & placements<br>Growing as a Data Scientist / Data Engineer<br>📫 Connect With Me<br>LinkedIn: https://www.linkedin.com/in/contactsachinmaurya<br>Email: maurya9580sachin@gmail.com<br>⭐ “Consistency and discipline create success.”
 
-## 🚀 About Me
-🎓 B.Tech CSE (Data Science) Student  
-💡 Passionate about Data Analysis, Machine Learning & Problem Solving  
-📊 Skilled in Python, SQL, Power BI, Excel & Data Visualization  
-💻 Learning DSA, Backend Development & System Design  
-📚 Building real-world projects and improving every day  
 
-## 🛠️ Technical Skills
-- Python & R
-- SQL
-- Power BI & MS Excel
-- Data Analysis & Visualization
-- Machine Learning (Fundamentals)
-- C++, DSA & OOPs
-- Git & GitHub
+## 🌐 Socials:
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/contactsachinmaurya) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:maurya9580sachin@gmail.com) 
 
-## 📈 Current Goals
-- Strengthening problem-solving skills  
-- Building impactful data projects  
-- Preparing for internships & placements  
-- Growing as a Data Scientist / Data  Engineer
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![R](https://img.shields.io/badge/r-%23276DC3.svg?style=for-the-badge&logo=r&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Airflow](https://img.shields.io/badge/Apache%20Airflow-017CEE?style=for-the-badge&logo=Apache%20Airflow&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=sachin9580&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=sachin9580&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=sachin9580&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-## 📫 Connect With Me
-- LinkedIn: https://www.linkedin.com/in/contactsachinmaurya
-- Email: maurya9580sachin@gmail.com
+---
+[![](https://komarev.com/ghpvc/?username=sachin9580&icon=0&color=0)](https://visitcount.itsvg.in)
 
-⭐ “Consistency and discipline create success.”
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
